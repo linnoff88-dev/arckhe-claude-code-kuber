@@ -92,8 +92,8 @@ Based on what was detected in Phase 1, help the user set up appropriate verifica
 
 ### For CLI Tools
 
-1. Check if asciinema is available (run \`which asciinema\`)
-2. If not available, inform the user that asciinema can help record verification sessions but is optional
+1. Check if asciarckhe is available (run \`which asciarckhe\`)
+2. If not available, inform the user that asciarckhe can help record verification sessions but is optional
 3. Tmux is typically system-installed, just verify it's available
 
 ### For API Services
@@ -132,7 +132,7 @@ Based on the areas detected in Phase 1, you may need to create multiple verifier
 
    For CLI tools:
    - Entry point command (e.g., "node ./cli.js" or "./target/debug/myapp")
-   - Whether to record with asciinema
+   - Whether to record with asciarckhe
 
    For APIs:
    - API server command
@@ -226,7 +226,7 @@ allowed-tools:
 \`\`\`yaml
 allowed-tools:
   - Tmux
-  - Bash(asciinema:*)
+  - Bash(asciarckhe:*)
   - Read
   - Glob
   - Grep
