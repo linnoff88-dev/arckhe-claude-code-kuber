@@ -1,3 +1,5 @@
+**Idiomas:** [Português](README.pt.md)
+
 # Claude Code's Entire Source Code Got Leaked via a Sourcemap in npm, Let's Talk About It
 
 > **PS:** I've also published this [breakdown on my blog](https://kuber.studio/blog/AI/Claude-Code's-Entire-Source-Code-Got-Leaked-via-a-Sourcemap-in-npm,-Let's-Talk-About-it) with a better reading experience and UX :)
